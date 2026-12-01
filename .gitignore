@@ -1,0 +1,8 @@
+.vs/
+[Bb]in/
+[Oo]bj/
+*.user
+*.suo
+*.db3
+*.db3-shm
+*.db3-wal

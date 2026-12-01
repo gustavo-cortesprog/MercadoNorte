@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<FlyoutPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+            xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+            x:Class="MercadoNorte.InventarioFlyout" FlyoutLayoutBehavior="Popover">
+    <FlyoutPage.Flyout>
+        <ContentPage Title="Menú" BackgroundColor="{StaticResource Papel}">
+            <Grid RowDefinitions="Auto,*,Auto" Padding="22,24" RowSpacing="20">
+                <VerticalStackLayout Spacing="4">
+                    <Label Text="Mercado Norte" FontSize="23" FontFamily="OpenSansSemibold" />
+                    <Label Text="Inventario" Style="{StaticResource TextoSecundario}" />
+                </VerticalStackLayout>
+                <ScrollView Grid.Row="1">
+                    <VerticalStackLayout Spacing="10">
+                        <Button Text="Añadir artículo" Style="{StaticResource Accion}"
+                                AutomationId="MenuAgregar" Clicked="MostrarRegistro" />
+                        <BoxView Margin="0,7" HeightRequest="1" Color="{StaticResource Linea}" />
+                        <Label Text="Tablas por categoría" Style="{StaticResource Etiqueta}" Margin="0,0,0,2" />
+                        <Button Text="Frutas y verduras" Style="{StaticResource OpcionMenu}"
+                                AutomationId="MenuFrutasVerduras" Clicked="MostrarFrutasVerduras" />
+                        <Button Text="Lácteos" Style="{StaticResource OpcionMenu}"
+                                AutomationId="MenuLacteos" Clicked="MostrarLacteos" />
+                        <Button Text="Carnes" Style="{StaticResource OpcionMenu}"
+                                AutomationId="MenuCarnes" Clicked="MostrarCarnes" />
+                    </VerticalStackLayout>
+                </ScrollView>
+                <Button Grid.Row="2" Text="Borrar inventario" Style="{StaticResource Borrado}"
+                        AutomationId="BorrarInventario" Clicked="BorrarInventario" />
+            </Grid>
+        </ContentPage>
+    </FlyoutPage.Flyout>
+</FlyoutPage>
